@@ -1,0 +1,55 @@
+GLOBAL COVID-19 DATA ANALYSIS - KEY INSIGHTS
+=================================================================
+
+1. COUNTRY WITH HIGHEST REPORTED CASES
+Country: United States
+Reported Cases: 103,436,829
+
+2. COUNTRY WITH HIGHEST REPORTED DEATHS
+Country: United States
+Reported Deaths: 1,240,795
+
+3. COUNTRY WITH HIGHEST FULLY VACCINATED COUNT
+Country: China
+Fully Vaccinated: 1,284,479,600
+
+4. COUNTRY WITH HIGHEST VACCINATION RATE
+Country: Gibraltar
+Vaccination Rate: 110.19%
+
+5. DATASET COVERAGE
+Number of Countries: 239
+Starting Date: 2020-01-01 00:00:00
+Ending Date: 2026-11-08 00:00:00
+
+6. GLOBAL COVID-19 SUMMARY
+Latest Available Date: 2026-11-08 00:00:00
+Reported Total Cases: 779491248.0
+Reported Total Deaths: 7118264.0
+Total Vaccinations: 0.0
+
+7. TOP 10 COUNTRIES BY REPORTED CASES
+       country  total_cases
+ United States  103436829.0
+         China   99381761.0
+         India   45056221.0
+        France   39067321.0
+       Germany   38437953.0
+        Brazil   38063273.0
+   South Korea   34571873.0
+         Japan   33803572.0
+         Italy   26969918.0
+United Kingdom   25152265.0
+
+8. TOP 10 COUNTRIES BY REPORTED DEATHS
+       country  total_deaths
+ United States     1240795.0
+        Brazil      704126.0
+         India      533849.0
+        Russia      404290.0
+        Mexico      335219.0
+United Kingdom      232652.0
+          Peru      221076.0
+         Italy      198523.0
+       Germany      174979.0
+        France      168207.0

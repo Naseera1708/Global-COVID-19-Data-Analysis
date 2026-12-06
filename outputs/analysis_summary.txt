@@ -1,0 +1,14 @@
+GLOBAL COVID-19 DATA ANALYSIS SUMMARY
+=======================================================
+
+Total reported cases across country-date records: 9614396026934.0
+Total reported deaths across country-date records: 101893712807.0
+Country with highest recorded cases: World
+Highest recorded cases: 779491248.0
+Country with highest recorded deaths: World
+Highest recorded deaths: 7118264.0
+Country with highest fully vaccinated count: World
+Highest fully vaccinated count: 5197972500.0
+Number of unique countries and territories: 262
+Average new cases per country-date record: 8567.79
+Average new deaths per country-date record: 82.10

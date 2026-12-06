@@ -1,0 +1,78 @@
+GLOBAL COVID-19 DATA ANALYSIS
+KEY FINDINGS
+============================================================
+
+1. DATASET OVERVIEW
+----------------------------------------
+Total records: 635,097
+Total columns: 61
+Date range: 01-01-2020 to 08-11-2026
+Countries/territories represented: 239
+
+2. TOP 10 COUNTRIES BY TOTAL CASES
+----------------------------------------
+1. ('United States', 'USA'): 103,436,829
+2. ('China', 'CHN'): 99,381,761
+3. ('India', 'IND'): 45,056,221
+4. ('France', 'FRA'): 39,067,321
+5. ('Germany', 'DEU'): 38,437,953
+6. ('Brazil', 'BRA'): 38,063,273
+7. ('South Korea', 'KOR'): 34,571,873
+8. ('Japan', 'JPN'): 33,803,572
+9. ('Italy', 'ITA'): 26,969,918
+10. ('United Kingdom', 'GBR'): 25,152,265
+
+3. TOP 10 COUNTRIES BY TOTAL DEATHS
+----------------------------------------
+1. ('United States', 'USA'): 1,240,795
+2. ('Brazil', 'BRA'): 704,126
+3. ('India', 'IND'): 533,849
+4. ('Russia', 'RUS'): 404,290
+5. ('Mexico', 'MEX'): 335,219
+6. ('United Kingdom', 'GBR'): 232,652
+7. ('Peru', 'PER'): 221,076
+8. ('Italy', 'ITA'): 198,523
+9. ('Germany', 'DEU'): 174,979
+10. ('France', 'FRA'): 168,207
+
+4. TOP 10 COUNTRIES BY FULL VACCINATION COUNT
+----------------------------------------
+1. ('China', 'CHN'): 1,284,479,600
+2. ('India', 'IND'): 951,990,500
+3. ('United States', 'USA'): 230,637,340
+4. ('Brazil', 'BRA'): 176,164,200
+5. ('Indonesia', 'IDN'): 174,965,140
+6. ('Bangladesh', 'BGD'): 142,201,680
+7. ('Pakistan', 'PAK'): 140,475,870
+8. ('Japan', 'JPN'): 103,455,224
+9. ('Vietnam', 'VNM'): 85,961,570
+10. ('Mexico', 'MEX'): 81,849,960
+
+5. TOP 10 COUNTRIES BY FULL VACCINATION RATE
+----------------------------------------
+1. ('Gibraltar', 'GIB'): 110.19%
+2. ('Cook Islands', 'COK'): 99.87%
+3. ('Qatar', 'QAT'): 98.61%
+4. ('Brunei', 'BRN'): 98.10%
+5. ('Nauru', 'NRU'): 95.97%
+6. ('United Arab Emirates', 'ARE'): 95.61%
+7. ('Tokelau', 'TKL'): 95.29%
+8. ('Tuvalu', 'TUV'): 94.94%
+9. ('Singapore', 'SGP'): 92.90%
+10. ('Macao', 'MAC'): 91.18%
+
+6. GLOBAL COVID-19 SUMMARY
+----------------------------------------
+Latest available date: 08-11-2026
+Reported total cases: 779,491,248
+Reported total deaths: 7,118,264
+People fully vaccinated: 0
+
+7. GENERAL OBSERVATIONS
+----------------------------------------
+The dataset provides information about COVID-19 cases, deaths, testing, hospital admissions, and vaccination.
+The country rankings are based on the maximum reported cumulative values available for each country.
+Vaccination counts and vaccination rates represent different measures and should be interpreted separately.
+Missing values may occur because certain indicators were not reported or were unavailable.
+
+Note: These findings are descriptive and do not establish causal relationships.
